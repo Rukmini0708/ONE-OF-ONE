@@ -1,0 +1,526 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="theme-color" content="#080807">
+    <meta name="color-scheme" content="dark">
+    <meta property="og:title" content="ONE OF ONE | A Birthday Experience">
+    <meta property="og:description" content="A universe created for someone extraordinary.">
+    <meta property="og:type" content="website">
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>✦</text></svg>">
+    <noscript><style>.loader{display:none}</style></noscript>
+    <meta name="description" content="ONE OF ONE — A celebration created for someone extraordinary.">
+
+    <title>ONE OF ONE | A Birthday Experience</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;500;600;700&family=Montserrat:wght@300;400;500;600&family=Caveat:wght@400;600&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/chapters.css">
+
+    <script src="js/main.js" defer></script>
+    <script src="js/content.js" defer></script>
+    <script src="js/chapters.js" defer></script>
+</head>
+
+<body>
+
+    <!-- LOADING SCREEN -->
+    <div class="loader" id="loader">
+        <span class="loader-text">O</span>
+    </div>
+
+    <!-- BACKGROUND PARTICLES -->
+    <canvas id="particles"></canvas>
+
+    <!-- MOUSE GLOW -->
+    <div class="cursor-glow"></div>
+
+    <!-- MUSIC TOGGLE -->
+    <button class="music-toggle" id="musicToggle" type="button" aria-pressed="false" aria-label="Toggle background music">♪ <span>MUSIC OFF</span></button>
+
+    <!-- NAVIGATION -->
+    <nav class="navigation">
+
+        <a href="#chapter1" class="logo">
+            ONE<span>OF</span>ONE
+        </a>
+
+        <div class="nav-right">
+            <span class="chapter-number">01 / 07</span>
+
+            <div class="nav-line">
+                <div class="nav-progress"></div>
+            </div>
+        </div>
+
+    </nav>
+
+
+    <!-- CHAPTER 01 -->
+    <main>
+
+        <section class="chapter chapter-one" id="chapter1">
+
+            <div class="chapter-label">
+                <span class="gold-line"></span>
+                A CELEBRATION BEYOND ORDINARY
+                <span class="gold-line"></span>
+            </div>
+
+
+            <!-- PORTAL -->
+            <div class="portal-container">
+
+                <div class="portal portal-outer"></div>
+
+                <div class="portal portal-middle"></div>
+
+                <div class="portal portal-inner"></div>
+
+                <div class="portal-core">
+                    <span>✦</span>
+                </div>
+
+                <div class="portal-light"></div>
+
+            </div>
+
+
+            <!-- HERO CONTENT -->
+            <div class="hero-content">
+
+                <p class="pre-title">
+                    THERE ARE BILLIONS OF STORIES
+                </p>
+
+                <h1>
+                    ONE <span>OF</span> ONE
+                </h1>
+
+                <p class="hero-subtitle">
+                    A universe created for someone extraordinary.
+                </p>
+
+                <p class="hero-description">
+                    Some people deserve more than just a birthday wish.
+                    They deserve an entire world.
+                </p>
+
+                <button class="enter-button" id="enterButton">
+
+                    <span>ENTER THE EXPERIENCE</span>
+
+                    <span class="button-arrow">↗</span>
+
+                </button>
+
+            </div>
+
+
+            <!-- SCROLL INDICATOR -->
+            <div class="scroll-indicator">
+
+                <span>SCROLL TO EXPLORE</span>
+
+                <div class="scroll-line"></div>
+
+            </div>
+
+
+            <!-- DECORATIVE TEXT -->
+            <div class="side-text side-left">
+                CREATED WITH PURPOSE
+            </div>
+
+            <div class="side-text side-right">
+                MADE FOR ONE
+            </div>
+
+        </section>
+
+
+        <!-- CHAPTER 02: THE UNIVERSE OF YOU -->
+        <section class="chapter universe-chapter" id="chapter2">
+
+            <!-- COSMIC BACKGROUND -->
+            <div class="cosmos-bg" aria-hidden="true">
+                <span class="star-layer layer-1"></span>
+                <span class="star-layer layer-2"></span>
+                <span class="star-layer layer-3"></span>
+                <span class="cosmic-glow glow-a"></span>
+                <span class="cosmic-glow glow-b"></span>
+                <span class="shooting-star shoot-1"></span>
+                <span class="shooting-star shoot-2"></span>
+                <span class="shooting-star shoot-3"></span>
+                <span class="shooting-star shoot-4"></span>
+            </div>
+
+            <div class="universe-heading">
+                <span class="section-number">CHAPTER 02 · A CONSTELLATION OF QUALITIES</span>
+                <h2>THE UNIVERSE <span>OF YOU</span></h2>
+                <p>Some people are made of stardust. You make the whole sky shine.</p>
+                <span class="universe-hint">EIGHT WORLDS ORBIT YOU · TAP ONE TO DISCOVER ITS LITTLE SECRET</span>
+            </div>
+
+            <div class="galaxy-stage" id="galaxyStage" aria-label="Interactive solar system with eight planets orbiting you">
+                <div class="galaxy-nebula"></div>
+                <div class="sonar sonar-1"></div>
+                <div class="sonar sonar-2"></div>
+                <div class="sonar sonar-3"></div>
+                <div class="asteroid-belt belt-a" aria-hidden="true"></div>
+                <div class="asteroid-belt belt-b" aria-hidden="true"></div>
+
+                <div class="orbit-ring ring-1">
+                    <button class="planet planet-dreams" type="button" data-planet="charm"
+                        aria-label="Discover Charm" aria-pressed="false">
+                        <span class="planet-counter">
+                            <span class="planet-surface"></span>
+                            <span class="planet-name">CHARM</span>
+                        </span>
+                    </button>
+                </div>
+
+                <div class="orbit-ring ring-2">
+                    <button class="planet planet-heart" type="button" data-planet="kindness"
+                        aria-label="Discover Kindness" aria-pressed="false">
+                        <span class="planet-counter">
+                            <span class="planet-surface"></span>
+                            <span class="planet-name">KINDNESS</span>
+                        </span>
+                    </button>
+                </div>
+
+                <div class="orbit-ring ring-3">
+                    <button class="planet planet-kindness" type="button" data-planet="confidence"
+                        aria-label="Discover Confidence" aria-pressed="false">
+                        <span class="planet-counter">
+                            <span class="planet-surface"></span><span class="moon" aria-hidden="true"></span>
+                            <span class="planet-name">CONFIDENCE</span>
+                        </span>
+                    </button>
+                </div>
+
+                <div class="orbit-ring ring-4">
+                    <button class="planet planet-strength" type="button" data-planet="intelligence"
+                        aria-label="Discover Intelligence" aria-pressed="false">
+                        <span class="planet-counter">
+                            <span class="planet-surface"></span>
+                            <span class="planet-name">INTELLIGENCE</span>
+                        </span>
+                    </button>
+                </div>
+
+                <div class="orbit-ring ring-5">
+                    <button class="planet planet-laughter" type="button" data-planet="laughter"
+                        aria-label="Discover Laughter" aria-pressed="false">
+                        <span class="planet-counter">
+                            <span class="planet-surface"></span>
+                            <span class="planet-name">LAUGHTER</span>
+                        </span>
+                    </button>
+                </div>
+
+                <div class="orbit-ring ring-6">
+                    <button class="planet planet-magic" type="button" data-planet="ambition"
+                        aria-label="Discover Ambition" aria-pressed="false">
+                        <span class="planet-counter">
+                            <span class="planet-surface"></span>
+                            <span class="planet-name">AMBITION</span>
+                        </span>
+                    </button>
+                </div>
+
+                <div class="orbit-ring ring-7">
+                    <button class="planet planet-wisdom" type="button" data-planet="uniqueness"
+                        aria-label="Discover Uniqueness" aria-pressed="false">
+                        <span class="planet-counter">
+                            <span class="planet-surface"></span>
+                            <span class="planet-name">UNIQUENESS</span>
+                        </span>
+                    </button>
+                </div>
+
+                <div class="orbit-ring ring-8">
+                    <button class="planet planet-grace" type="button" data-planet="mystery"
+                        aria-label="Discover Mystery" aria-pressed="false">
+                        <span class="planet-counter">
+                            <span class="planet-surface"></span>
+                            <span class="planet-name">MYSTERY</span>
+                        </span>
+                    </button>
+                </div>
+
+                <div class="galaxy-sun" aria-hidden="true">
+                    <i class="sun-rays"></i>
+                    <i class="sun-halo"></i>
+                    <span>✦</span>
+                    <small>YOU</small>
+                </div>
+
+                <span class="orbit-star star-a" aria-hidden="true">✦</span>
+                <span class="orbit-star star-b" aria-hidden="true">✧</span>
+                <span class="orbit-star star-c" aria-hidden="true">✦</span>
+                <span class="orbit-star star-d" aria-hidden="true">✧</span>
+                <span class="orbit-star star-e" aria-hidden="true">✦</span>
+                <span class="orbit-star star-f" aria-hidden="true">✧</span>
+            </div>
+
+            <div class="planet-message" id="planetMessage" role="status" aria-live="polite">
+                <span class="message-kicker">A LITTLE NOTE FROM THE COSMOS</span>
+                <span class="message-count" id="planetCount">0 / 8 WORLDS DISCOVERED</span>
+                <h3 id="planetMessageTitle">Your universe is waiting</h3>
+                <p id="planetMessageText">Choose any glowing planet above. Each one holds a reason this world is brighter with you in it.</p>
+            </div>
+
+            <a class="next-chapter-link" href="#chapter3">CONTINUE THE JOURNEY <span>↓</span></a>
+
+        </section>
+
+
+        <!-- CHAPTER 03: WORDS NEVER SAID -->
+        <section class="chapter words-chapter" id="chapter3">
+            <div class="words-glow" aria-hidden="true"></div>
+            <div class="ch-heading">
+                <span class="section-number">CHAPTER 03 · THE EMOTIONAL HEART</span>
+                <h2>WORDS <span>NEVER SAID</span></h2>
+                <p>Some feelings deserve more than a simple "happy birthday".</p>
+            </div>
+
+            <div class="typing-card" id="typingCard">
+                <div class="typing-line" id="typeLine1"></div>
+                <div class="typing-line typing-soft" id="typeLine2"></div>
+                <div class="typing-line typing-soft" id="typeLine3"></div>
+                <span class="type-caret" aria-hidden="true"></span>
+            </div>
+
+            <span class="ch-hint" id="notesHint">SIX LITTLE NOTES ARE FLOATING AROUND · TAP TO UNFOLD EACH ONE</span>
+
+            <div class="notes-stage" id="notesStage"></div>
+            <div class="note-counter" id="noteCounter" aria-live="polite"></div>
+
+            <a class="next-chapter-link" href="#chapter4">TIME FOR THE CELEBRATION <span>↓</span></a>
+        </section>
+
+
+        <!-- CHAPTER 04: THE IMPOSSIBLE CELEBRATION -->
+        <section class="chapter cake-chapter" id="chapter4">
+            <canvas class="confetti-canvas" id="confettiCanvas" aria-hidden="true"></canvas>
+            <div class="balloon-layer" id="balloonLayer" aria-hidden="true"></div>
+
+            <div class="ch-heading">
+                <span class="section-number">CHAPTER 04 · CAKE TIME!</span>
+                <h2>THE IMPOSSIBLE <span>CELEBRATION</span></h2>
+                <p>Every birthday deserves a little magic.</p>
+            </div>
+
+            <div class="cake-status" id="cakeStatus" role="status" aria-live="polite">Tap each candle to light it · 0 / 5</div>
+
+            <div class="cake-wrap" id="cakeWrap">
+                <div class="wish-aura" id="wishAura" aria-hidden="true"></div>
+                <div class="cake" id="cake">
+                    <div class="tier tier-top">
+                        <div class="candles" id="candles">
+                            <button class="candle" type="button" aria-label="Light candle 1"><i class="flame"></i><i class="smoke"></i><b></b></button>
+                            <button class="candle" type="button" aria-label="Light candle 2"><i class="flame"></i><i class="smoke"></i><b></b></button>
+                            <button class="candle" type="button" aria-label="Light candle 3"><i class="flame"></i><i class="smoke"></i><b></b></button>
+                            <button class="candle" type="button" aria-label="Light candle 4"><i class="flame"></i><i class="smoke"></i><b></b></button>
+                            <button class="candle" type="button" aria-label="Light candle 5"><i class="flame"></i><i class="smoke"></i><b></b></button>
+                        </div>
+                        <span class="tier-label">✦</span>
+                    </div>
+                    <div class="tier tier-mid"><span class="tier-label">HAPPIEST</span></div>
+                    <div class="tier tier-bottom">
+                        <span class="tier-label">B'DAYYYY</span>
+                        <i class="cut-gap" id="cutGap"></i>
+                        <i class="slice" id="slice"><em>♥</em></i>
+                    </div>
+                    <div class="plate"></div>
+                    <div class="knife" id="knife" aria-hidden="true"></div>
+                </div>
+            </div>
+
+            <div class="wish-form" id="wishForm" hidden>
+                <input class="wish-input" id="wishInput" type="text" maxlength="90" autocomplete="off" placeholder="Type your wish here…" aria-label="Type your wish">
+                <div class="wish-buttons">
+                    <button class="gold-btn small" type="button" id="wishSend">SEND IT TO THE STARS ✦</button>
+                    <button class="wish-skip" type="button" id="wishSkip">KEEP IT IN MY HEART</button>
+                </div>
+                <span class="wish-note">ONLY THE STARS WILL SEE IT · NOTHING IS SAVED</span>
+            </div>
+
+            <div class="cake-actions">
+                <button class="gold-btn" type="button" id="cakeAction" hidden></button>
+            </div>
+
+            <a class="next-chapter-link" href="#chapter5">OPEN THE GIFTS <span>↓</span></a>
+        </section>
+
+
+        <!-- CHAPTER 05: THE GIFT DIMENSION -->
+        <section class="chapter gift-chapter" id="chapter5">
+            <div class="ch-heading">
+                <span class="section-number">CHAPTER 05 · THE GIFT DIMENSION</span>
+                <h2>THE GIFT <span>DIMENSION</span></h2>
+                <p>Not every gift comes wrapped in a box.</p>
+                <span class="ch-hint" id="giftHint">OPEN ALL EIGHT TO UNLOCK THE ULTIMATE MYSTERY GIFT</span>
+            </div>
+
+            <div class="gift-grid" id="giftGrid"></div>
+            <div class="note-counter" id="giftCounter" aria-live="polite"></div>
+
+            <div class="gift-modal" id="giftModal" hidden>
+                <div class="gift-modal-card" role="dialog" aria-modal="true" aria-labelledby="giftModalTitle">
+                    <div class="gm-emoji" id="giftModalEmoji"></div>
+                    <h3 id="giftModalTitle"></h3>
+                    <p id="giftModalText"></p>
+                    <div class="scratch-box" id="scratchBox" hidden>
+                        <p class="scratch-text" id="scratchText"></p>
+                        <canvas class="scratch-canvas" id="scratchCanvas" aria-label="Scratch card: drag to reveal"></canvas>
+                        <span class="scratch-hint" id="scratchHint">DRAG YOUR FINGER TO SCRATCH ✦</span>
+                    </div>
+                    <button class="gold-btn small" type="button" id="giftModalClose">CLOSE</button>
+                </div>
+            </div>
+
+            <a class="next-chapter-link" href="#chapter6">THE LAST LETTER <span>↓</span></a>
+        </section>
+
+
+        <!-- CHAPTER 06: THE LAST LETTER -->
+        <section class="chapter letter-chapter" id="chapter6">
+            <div class="ch-heading">
+                <span class="section-number">CHAPTER 06 · THE LAST LETTER</span>
+                <h2>THE LAST <span>LETTER</span></h2>
+                <p>Open when you are ready.</p>
+            </div>
+
+            <div class="envelope-scene" id="envelopeScene">
+                <div class="envelope" id="envelope">
+                    <div class="env-back"></div>
+                    <div class="env-paper"><span class="hand">For you ♥</span></div>
+                    <div class="env-front"></div>
+                    <div class="env-flap"></div>
+                    <button class="wax-seal" type="button" id="waxSeal" aria-label="Break the wax seal">
+                        <span class="seal-half seal-left"></span>
+                        <span class="seal-half seal-right"></span>
+                        <span class="seal-mark">O</span>
+                    </button>
+                </div>
+                <span class="ch-hint" id="sealHint">TAP THE WAX SEAL TO BREAK IT</span>
+            </div>
+
+            <article class="letter" id="letter" aria-live="polite">
+                <div class="letter-inner">
+                    <p class="letter-date hand" id="letterDate"></p>
+                    <h3 class="hand" id="letterGreeting"></h3>
+                    <div id="letterBody"></div>
+                    <p class="letter-sign hand" id="letterSign"></p>
+                </div>
+            </article>
+
+            <!-- SECOND LETTER: revealed only after the first letter is read -->
+            <div class="envelope-scene second-envelope-scene" id="secondEnvelopeScene" aria-hidden="true">
+                <p class="second-envelope-kicker">THERE IS ONE MORE THING...</p>
+                <div class="envelope second-envelope" id="secondEnvelope">
+                    <div class="env-back"></div>
+                    <div class="env-paper"><span class="hand">One more for you ♥</span></div>
+                    <div class="env-front"></div>
+                    <div class="env-flap"></div>
+                    <button class="wax-seal second-wax-seal" type="button" id="secondWaxSeal" aria-label="Open the second letter">
+                        <span class="seal-half seal-left"></span>
+                        <span class="seal-half seal-right"></span>
+                        <span class="seal-mark">♡</span>
+                    </button>
+                </div>
+                <span class="ch-hint">A LITTLE MORE FROM MY HEART · TAP TO OPEN</span>
+            </div>
+
+            <article class="letter second-letter" id="secondLetter" aria-live="polite">
+                <div class="letter-inner">
+                    <p class="letter-date hand">A LITTLE MORE FROM MY HEART</p>
+                    <h3 class="hand">One More Thing...</h3>
+                    <div class="second-letter-body" id="secondLetterBody">
+                        <p>First of all I'm Sorry for liking you through all this time I didn't plan it at all.I wish to get over this feeling but whenever I tried to Move on, the feeling towards you grows even stronger</p>
+                        <p>I Know you love someone it will never be ME definitely! I wish you the best in your life and success in whatever you have been doing. If one day you think that nobody will proud with you don't worry you still have someone that always proud of you and support you <3</p>
+                        <p>It's okay if you don't return this feeling but i will support you until this feeling fades away and forever, because of you i know how was the feeling of "FALLING IN LOVE"</p> 
+                        <p>If you were never meant to be mine, why did destiny let our paths cross??? Why did every prayer quietly begin with your name??? And if loving you from afar is the only place I was ever meant to have in your life, then that's where my prayers will always find you Take Care of Yourself ♥</p>
+                    </div>
+                    <p class="letter-sign hand" id="secondLetterSign">With all my love ♥</p>
+                </div>
+            </article>
+
+            <a class="next-chapter-link" id="chapterSixContinue" href="#chapter7" hidden>THE GRAND FINALE <span>↓</span></a>
+        </section>
+
+
+        <!-- CHAPTER 07: THE GRAND FINALE -->
+        <section class="chapter finale-chapter" id="chapter7">
+            <canvas class="fireworks-canvas" id="fireworksCanvas" aria-hidden="true"></canvas>
+
+            <div class="finale-content">
+                <span class="section-number">CHAPTER 07 · THE GRAND FINALE</span>
+                <p class="finale-kicker" id="finaleKicker">AND NOW, THE MOMENT THE WHOLE UNIVERSE HAS BEEN WAITING FOR</p>
+                <h2 class="finale-happy" id="finaleHappy">HAPPY BIRTHDAY</h2>
+                <h1 class="finale-name" id="finaleName" aria-label="Birthday name"></h1>
+                <p class="finale-wish" id="finaleWish"></p>
+                <div class="finale-end" id="finaleEnd">
+                    <span class="gold-line"></span>
+                    <strong>ONE <i>OF</i> ONE</strong>
+                    <span class="gold-line"></span>
+                </div>
+                <button class="gold-btn" type="button" id="relaunch">✦ LAUNCH MORE FIREWORKS</button>
+                <a class="next-chapter-link" href="#epilogue">ONE LAST THING <span>↓</span></a>
+            </div>
+        </section>
+
+
+        <!-- EPILOGUE: THE ONE OF ONE ENVELOPE -->
+        <section class="epilogue" id="epilogue">
+            <div class="epi-stars" aria-hidden="true"></div>
+            <span class="section-number">ONE LAST THING</span>
+
+            <div class="envelope-scene" id="finalScene">
+                <div class="envelope final-env" id="finalEnvelope">
+                    <div class="env-back"></div>
+                    <div class="env-paper"><span class="hand">One of One ✦</span></div>
+                    <div class="env-front"></div>
+                    <div class="env-flap"></div>
+                    <button class="wax-seal" type="button" id="finalSeal" aria-label="Break the seal">
+                        <span class="seal-half seal-left"></span>
+                        <span class="seal-half seal-right"></span>
+                        <span class="seal-mark">✦</span>
+                    </button>
+                </div>
+                <span class="ch-hint" id="finalHint">TAP THE GOLDEN SEAL TO OPEN</span>
+            </div>
+
+            <article class="letter final-letter" id="finalLetter" aria-live="polite">
+                <div class="letter-inner">
+                    <h3 id="finalLabel"></h3>
+                    <div id="finalBody"></div>
+                    <p class="letter-sign" id="finalSign"></p>
+                </div>
+            </article>
+
+            <div class="reply-wrap" id="replyWrap" hidden>
+                <a class="gold-btn reply-btn" id="replyBtn" href="#" target="_blank" rel="noopener">✦ REPLY TO ME</a>
+                <a class="reply-alt" id="replyAlt" href="#" hidden>or send an email</a>
+            </div>
+        </section>
+
+    </main>
+
+
+    <footer>
+        <p>ONE OF ONE</p>
+        <span>MADE WITH LOVE · CREATED FOR ONE</span>
+    </footer>
+
+</body>
+</html>
